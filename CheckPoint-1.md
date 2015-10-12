@@ -1,7 +1,7 @@
 Goals for initial stage:
 
 Create a simple book of record system with the following features
-1.	Manual Trade entry screen for commodity futures trades
+1.	Manual Trade entry screen for commodity futures trades DONE
 2.	Store trade details in a database 
 3.	Produce a CSV show each trade entered
 4.	Produce a CSV showing aggregate positions (irrespective of purchase price)
